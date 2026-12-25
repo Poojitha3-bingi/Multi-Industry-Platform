@@ -1,4 +1,4 @@
-import React from "react";
+import React from 'react';
 import {
   HeartPulse,
   Stethoscope,
@@ -32,7 +32,7 @@ import {
   BookOpen,
   Scissors,
   Heart,
-} from "lucide-react";
+} from 'lucide-react';
 
 const ICON_MAP = {
   HeartPulse,
@@ -69,16 +69,16 @@ const ICON_MAP = {
   Heart,
 };
 
-export function DynamicIcon({ name, size = 20, className = "", style }) {
+export function DynamicIcon({ name, size = 20, className = '', style }) {
   const Icon = ICON_MAP[name] || Building2;
   return <Icon size={size} className={className} style={style} />;
 }
 
 export const INDUSTRY_OPTIONS = [
-  { key: "hospital", label: "Hospital / Healthcare", icon: "HeartPulse" },
-  { key: "it-software", label: "IT & Software", icon: "Cpu" },
-  { key: "real-estate", label: "Real Estate", icon: "Building2" },
-  { key: "restaurant", label: "Restaurant", icon: "UtensilsCrossed" },
-  { key: "education", label: "Education & Training", icon: "GraduationCap" },
-  { key: "salon", label: "Salon & Wellness", icon: "Scissors" },
+  { key: 'hospital', label: 'Hospital / Healthcare', icon: 'HeartPulse' },
+  { key: 'it-software', label: 'IT & Software', icon: 'Cpu' },
+  { key: 'real-estate', label: 'Real Estate', icon: 'Building2' },
+  { key: 'restaurant', label: 'Restaurant', icon: 'UtensilsCrossed' },
+  { key: 'education', label: 'Education & Training', icon: 'GraduationCap' },
+  { key: 'salon', label: 'Salon & Wellness', icon: 'Scissors' },
 ];
