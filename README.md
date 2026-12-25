@@ -213,19 +213,19 @@ Before running the project, create ".env" files in both the backend and frontend
 Backend Environment Variables
 
 PORT=5000
-MONGODB_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
-JWT_EXPIRES_IN=7d
-CLIENT_ORIGIN=http://localhost:5173
-PUBLIC_BASE_URL=http://localhost:5173
-UPLOAD_DIR=public/uploads
-MAX_UPLOAD_MB=5
-RAZORPAY_KEY_ID=your_razorpay_key_id
-RAZORPAY_KEY_SECRET=your_razorpay_key_secret
+MONGODB_URI=
+JWT_SECRET=
+JWT_EXPIRES_IN=
+CLIENT_ORIGIN=
+PUBLIC_BASE_URL=
+UPLOAD_DIR=
+MAX_UPLOAD_MB=
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
 
 Frontend Environment Variables
 
-VITE_API_BASE_URL=http://localhost:5000
+VITE_API_BASE_URL=
 
 9. Steps to Run the Project Locally
 
