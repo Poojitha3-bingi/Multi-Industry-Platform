@@ -17,8 +17,8 @@ The platform supports multiple industries and provides different templates based
 
 The following test account can be used to access the application.
 
-- Email: sampleuser
-- Password: sampluser123
+- Email: client@gmail.com
+- Password: client123
 
 4. Features of the Project
 
