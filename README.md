@@ -131,12 +131,11 @@ Member 4| G Madhurima| Backend Developer| Industry Theme APIs, Template Manageme
 
 7. Project Folder Structure
 
+   
 Multi-Industry-Platform/
 │
 ├── backend/
-│   ├── app.js
 │   ├── bin/
-│   │   └── www
 │   ├── config/
 │   │   └── db.js
 │   ├── middleware/
@@ -159,21 +158,20 @@ Multi-Industry-Platform/
 │   │   ├── orders.js
 │   │   ├── upload.js
 │   │   └── public.js
-│   ├── seed/
-│   │   ├── seed.js
-│   │   └── seedData.js
 │   ├── utils/
 │   │   ├── validators.js
 │   │   ├── slugify.js
 │   │   └── mapEmbed.js
 │   ├── public/
 │   │   └── uploads/
+│   ├── app.js
+│   ├── seed.js
+│   ├── seedData.js
 │   ├── .env.example
 │   └── package.json
 │
 ├── frontend/
 │   ├── public/
-│   │   └── buildit-video.mp4
 │   ├── src/
 │   │   ├── api/
 │   │   ├── context/
@@ -183,12 +181,7 @@ Multi-Industry-Platform/
 │   │   │   ├── Toast.jsx
 │   │   │   ├── ProtectedRoute.jsx
 │   │   │   ├── ImageUploadField.jsx
-│   │   │   ├── GoogleMapPreview.jsx
-│   │   │   ├── CheckoutModal.jsx
-│   │   │   ├── TemplatePreviewModal.jsx
-│   │   │   ├── TemplateCustomizerModal.jsx
-│   │   │   ├── IndustryIllustration.jsx
-│   │   │   └── templates/
+│   │   │   └── GoogleMapPreview.jsx
 │   │   ├── pages/
 │   │   │   ├── LandingPage.jsx
 │   │   │   ├── LoginPage.jsx
@@ -206,7 +199,9 @@ Multi-Industry-Platform/
 │
 └── README.md
 
-8. Environment Variables
+
+
+9. Environment Variables
 
 Before running the project, create ".env" files in both the backend and frontend folders.
 
