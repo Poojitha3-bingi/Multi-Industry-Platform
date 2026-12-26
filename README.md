@@ -173,16 +173,46 @@ Multi-Industry-Platform/
 │
 ├── frontend/
 │   ├── public/
+│   │
 │   ├── src/
+│   │   │
 │   │   ├── api/
+│   │   │   ├── axiosInstance.js
+│   │   │   ├── auth/
+│   │   │   │   └── authApi.js
+│   │   │   ├── website/
+│   │   │   │   └── websiteApi.js
+│   │   │   ├── themes/
+│   │   │   │   └── themesApi.js
+│   │   │   ├── orders/
+│   │   │   │   └── ordersApi.js
+│   │   │   ├── upload/
+│   │   │   │   └── uploadApi.js
+│   │   │   └── public/
+│   │   │       └── publicApi.js
+│   │   │
 │   │   ├── context/
 │   │   │   └── AuthContext.jsx
+│   │   │
 │   │   ├── components/
 │   │   │   ├── Navbar.jsx
 │   │   │   ├── Toast.jsx
 │   │   │   ├── ProtectedRoute.jsx
 │   │   │   ├── ImageUploadField.jsx
-│   │   │   └── GoogleMapPreview.jsx
+│   │   │   ├── GoogleMapPreview.jsx
+│   │   │   ├── IndustryIllustration.jsx
+│   │   │   ├── CheckoutModal.jsx
+│   │   │   ├── TemplatePreviewModal.jsx
+│   │   │   ├── TemplateCustomizerModal.jsx
+│   │   │   │
+│   │   │   └── templates/
+│   │   │       ├── BasicTemplate.jsx
+│   │   │       ├── StandardTemplate.jsx
+│   │   │       ├── ProfessionalTemplate.jsx
+│   │   │       ├── PremiumTemplate.jsx
+│   │   │       ├── SiteBlocks.jsx
+│   │   │       └── SiteRenderer.jsx
+│   │   │
 │   │   ├── pages/
 │   │   │   ├── LandingPage.jsx
 │   │   │   ├── LoginPage.jsx
@@ -191,10 +221,22 @@ Multi-Industry-Platform/
 │   │   │   ├── BusinessFormPage.jsx
 │   │   │   ├── TemplatesPage.jsx
 │   │   │   └── PublicSitePage.jsx
+│   │   │
+│   │   ├── config/
+│   │   │   └── industryFormConfig.js
+│   │   │
+│   │   ├── utils/
+│   │   │   ├── industryIcons.jsx
+│   │   │   ├── mapUtils.js
+│   │   │   ├── media.js
+│   │   │   └── themeMerge.js
+│   │   │
 │   │   ├── styles/
 │   │   │   └── index.css
-│   │   ├── utils/
-│   │   └── App.jsx
+│   │   │
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   │
 │   ├── .env.example
 │   └── package.json
 │
