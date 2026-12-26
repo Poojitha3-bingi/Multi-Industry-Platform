@@ -124,6 +124,7 @@ Development Tools
 The project was developed by a team of four members. The work was divided between frontend and backend development.
 
 Member| Name| Role| Contribution
+|:---|:---:|:---:|---:|
 Member 1| V Bharathi| Frontend Developer| Authentication UI, Registration and Login, Business Details Form, Image Upload UI, Google Maps Preview
 Member 2| Ch Subbareddy| Frontend Developer| Landing Page, Dashboard, Industry Theme Selection, Template Selection, Template Customization, Public Website Rendering
 Member 3| B Poojitha| Backend Developer| User Authentication APIs, User Management, Business Profile Management, Input Validation, Slug Generation, Database Configuration and Backend Integration
@@ -131,7 +132,7 @@ Member 4| G Madhurima| Backend Developer| Industry Theme APIs, Template Manageme
 
 7. Project Folder Structure
 
-   
+ ```  
 Multi-Industry-Platform/
 │
 ├── backend/
@@ -198,6 +199,7 @@ Multi-Industry-Platform/
 │   └── package.json
 │
 └── README.md
+```
 
 
 
@@ -281,6 +283,7 @@ The frontend will run at:
 The following are the main API endpoints used in the project.
 
 Method| Endpoint| Description
+|:---|:---:|---:|
 POST| "/api/auth/register"| Register a new user
 POST| "/api/auth/login"| Login user
 GET| "/api/auth/me"| Get logged-in user details
